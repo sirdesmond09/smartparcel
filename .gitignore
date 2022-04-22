@@ -85,8 +85,9 @@ target/
 __pycache__/
 local_settings.py
 
-.env
 db.sqlite3
 fire_cred.json
 prod_fire_cred.json
 fire_base_errors
+config.bat
+node_modules
